@@ -1,0 +1,21 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\EDA LAB\q1kicad\Inverter.net
+Start Time: Sun Nov 15 21:02:45 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Instance "q2:M2": Length shorter than recommended for a level 1 MOSFET.
+C:\EDA LAB\q1kicad\Inverter.net(8): Missing value, assuming 0V @ DC.
+
+Vin N002 0
+^^^^^^^^^^
+Total elapsed time: 0.100 seconds.
+
+Files loaded:
+C:\EDA LAB\q1kicad\Inverter.net
+C:\Users\Lenovo\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\EDA LAB\q1kicad\2N7000.nxp.lib
+C:\EDA LAB\q1kicad\BS250.philips.lib
+
